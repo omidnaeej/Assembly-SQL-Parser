@@ -1,0 +1,4 @@
+id:int,name:str,color:str,count:int
+2,"Banana","Yellow",30
+3,"Orange","Orange",25
+4,"Grapes","Green",40

@@ -1,0 +1,52 @@
+CREATE TABLE:
+
+CREATE TABLE students (id:int,name:str,grade:int,graduation:str)
+CREATE TABLE fruits (id:int,name:str,color:str,count:int)
+
+INSERT INTO:
+
+INSERT INTO students VALUES (1,"Ali",85,"2024-06")
+INSERT INTO fruits VALUES (1,"Apple","Red",15)
+INSERT INTO students VALUES (2,"Sara",92,"2025-01")
+INSERT INTO fruits VALUES (2,"Banana","Yellow",30)
+INSERT INTO students VALUES (3,"Reza",76,"2023-09")
+INSERT INTO fruits VALUES (3,"Orange","Orange",25)
+INSERT INTO students VALUES (4,"osama",88,"2024-12")
+INSERT INTO fruits VALUES (4,"Grapes","Green",40)
+INSERT INTO students VALUES (5,"Omid",95,"2025-07")
+INSERT INTO fruits VALUES (5,"Strawberry","Red",12)
+
+SELECT *:
+
+SELECT * FROM fruits
+
+SELECT * FROM students
+
+SELECT (COLUMNS):
+
+SELECT id FROM students
+
+SELECT name,graduation FROM students
+
+SELECT name,color FROM fruits
+
+SELECT (1 CONDTION):
+
+SELECT id,name FROM students WHERE grade>90
+
+SELECT id,graduation FROM students WHERE name="Ali"
+
+SELECT * FROM fruits WHERE count<30
+
+DELETE FROM:
+
+DELETE FROM students WHERE name="Sara"
+SELECT * FROM students
+
+DELETE FROM fruits WHERE count<20
+SELECT * FROM fruits
+
+DESCRIBE:
+
+DESCRIBE students
+DESCRIBE fruits

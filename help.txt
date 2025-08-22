@@ -1,0 +1,5 @@
+Compile and run:
+
+nasm -f elf64 dbms.asm -o dbms.o
+ld -m elf_x86_64 dbms.o -o dbms
+./dbms
